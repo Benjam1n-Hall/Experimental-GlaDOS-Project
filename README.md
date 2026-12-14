@@ -109,34 +109,7 @@ Bring your own API keys. Any required accounts, API keys, usage limits, subscrip
 Do not commit API keys, passwords, tokens, private IP details, or other credentials to a public repository. Use environment variables or a local configuration file excluded from version control. If you publish a fork, check it for credentials before pushing.
 How the pieces fit together:
 
-The original setup separates the work across two computers:
-                  ┌─────────────────────────┐
-                  │       USB Microphone      │
-                  └────────────┬────────────┘
-                               │
-                               ▼
-┌──────────────────────────────────────────────────┐
-│                  Raspberry Pi                         │
-│                                                       │
-│  Wake word / speech input                             │
-│  Main Python application                              │
-│  Tkinter terminal UI                                  │
-│  Web control panel                                    │
-│  Weather, news, and Arduino integrations              │
-└──────────────────────┬───────────────────────────┘
-                         │   Local network requests
-                         ▼
-┌──────────────────────────────────────────────────┐
-│             Second Linux Computer                     │
-│                                                       │
-│  Ollama + GLaDOS-tuned language model                 │
-│  Flask TTS server                                     │
-│  sherpa-onnx + Piper voice model                      │
-└──────────────────────┬───────────────────────────┘
-                         │ Generated audio
-                         ▼
-               Raspberry Pi speaker
-The Raspberry Pi handles the interaction and orchestration. The second computer handles language generation and speech synthesis. In the original build, the two machines were connected directly over Ethernet with static addresses; your network configuration can be different, provided the Pi can reach the relevant services.
+The original setup separates the work across two computers. The Raspberry Pi handles the interaction and orchestration, and the second computer handles language generation and speech synthesis. In the original build, the two machines were connected directly over Ethernet with static addresses; your network configuration can be different, provided the Pi can reach the relevant services.
 
 
 Configuration you'll likely need to change:
