@@ -1,0 +1,22 @@
+VOICE MODEL REQUIRED
+The TTS server does not include a voice. Download a Piper (VITS) voice in
+ONNX format that has been packaged for sherpa-onnx:
+
+  https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+
+Pick a file starting with "vits-piper-", for example
+vits-piper-en_US-lessac-medium.tar.bz2. Extract it and copy these next to
+tts_server.py:
+
+  the .onnx file
+  tokens.txt
+  espeak-ng-data/   (the whole folder)
+
+Then set TTS_MODEL to the .onnx filename, for example
+  TTS_MODEL=en_US-lessac-medium.onnx python3 tts_server.py
+If you run it as a service, add this under [Service]:
+  Environment=TTS_MODEL=en_US-lessac-medium.onnx
+
+Python packages: flask numpy psutil sherpa-onnx
+
+Each voice has its own license. Check its model card before using or sharing it.
