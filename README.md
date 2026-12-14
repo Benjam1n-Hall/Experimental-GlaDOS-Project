@@ -45,11 +45,11 @@ Some features depend on external services, API access, or additional hardware. S
 
 Hardware:
 The original setup was built around the following arrangement. Equivalent hardware may work, but it will likely require configuration changes.
-Main assistant
-- Raspberry Pi 3 — runs the main Python application, audio input/output, terminal UI, and web control panel.
-- USB microphone — used for voice input. The code includes name-based device detection, but the device-name match may need changing.
-- Speaker or audio output — used to play generated speech.
-- Network connection — the Pi needs to communicate with the computer running Ollama and the TTS server.
+
+- Raspberry Pi 3: runs the main Python application, audio input/output, terminal UI, and web control panel.
+- USB microphone: used for voice input. The code includes name-based device detection, but the device-name match may need changing.
+- Speaker or audio output: used to play generated speech.
+- Network connection: the Pi needs to communicate with the computer running Ollama and the TTS server.
 
 A separate Linux computer runs:
 - Ollama and the language model.
