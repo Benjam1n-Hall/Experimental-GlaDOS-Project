@@ -1,5 +1,10 @@
 This is a voice assistant inspired by GLaDOS from Portal. It listens for a wake word, records speech, sends the request to an AI model, generates a spoken response, and delivers it through a speaker.
 
+Video Documentation:
+
+[![GlaDOS Assistant Project Documentation](https://youtube.com)](https://www.youtube.com/watch?v=QTCVgHc9tXY)
+
+
 This project grew out of a personal experiment/tinkering. It was built to be fun, to learn how the different pieces fit together, and to make a GLaDOS-style assistant work with the hardware I had available.
 
 It is shared in case someone else finds it useful. It is not a polished, plug-and-play product or a promise of ongoing development.
